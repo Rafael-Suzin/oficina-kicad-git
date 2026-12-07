@@ -1,0 +1,45 @@
+bugs
+
+Arrumado
+/quem não autocompleta (extras/alias devem?)' 
+
+user0> /quem
+usuarios: user2
+user0> /q
+
+o auto completar coloca um espaço e dai não encontra o comando
+user2 [user0]> /ajuda 
+comando desconhecido: /ajuda  (tente /ajuda)
+user2 [user0]> /ajuda
+comandos disponiveis:
+
+
+
+Arrumado
+o user de conversar pega o espaço (no autocompletar) e dai não encontra nenhum "user0 "
+
+user2> /conversar user0 
+erro 5: usuario nao encontrado
+user2> /conversar user0
+conversa aberta com user0
+
+Aberto
+o autocompletar de /conversar repete o mesmo usario
+
+	user2 [1]> /conversar 1
+	erro 7: ja em conversa
+	user2 [1]> /conversar 1 1 1 
+
+	como não não como conversar com mais de um ao mesmo tempo, não faz sentido o auto completar continar colocando usar
+
+	1> /usuarios 
+	usuarios: tres ola
+	1> /conversar 
+	ola   tres  
+	1> /conversar 
+	ola   tres  
+	1> /conversar ola 
+	ola   tres  
+	1> /conversar ola tres 
+	erro 5: usuario nao encontrado
+
